@@ -24,7 +24,7 @@ EMAIL = "mejehaarc@gmail.com"
 LINKEDIN = "https://www.linkedin.com/in/nedum-mejeha"
 GITHUB = "https://github.com/mej94"
 REPO = "https://github.com/mej94/BiM_-Portfolio-"
-SITE_URL = "https://chukwunedum-mejeha.netlify.app"
+SITE_URL = "https://portfoliomejeha.netlify.app"
 
 PROJECTS = [
     dict(slug="mhh", code="MHH", num="01", opener=5, sheets=[6, 7, 8, 9, 10, 11, 12],
