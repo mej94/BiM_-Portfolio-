@@ -24,7 +24,7 @@ EMAIL = "mejehaarc@gmail.com"
 LINKEDIN = "https://www.linkedin.com/in/nedum-mejeha"
 GITHUB = "https://github.com/mej94"
 REPO = "https://github.com/mej94/BiM_-Portfolio-"
-SITE_URL = "https://chukwunedum-mejeha.vercel.app"
+SITE_URL = "https://chukwunedum-mejeha.netlify.app"
 
 PROJECTS = [
     dict(slug="mhh", code="MHH", num="01", opener=5, sheets=[6, 7, 8, 9, 10, 11, 12],
@@ -254,7 +254,7 @@ def head(title, desc, path):
 
 def footer():
     stack = ["HTML5", "CSS custom properties", "CSS grid", "Vanilla JS (ES modules)", "Canvas 2D", "IntersectionObserver",
-             "Python build pipeline", "Pillow, WebP", "Playwright", "Vercel", "GitHub"]
+             "Python build pipeline", "Pillow, WebP", "Playwright", "Netlify", "GitHub"]
     chips = "".join(f'<li>{s}</li>' for s in stack)
     return f"""</main>
 <footer class="foot">
@@ -532,7 +532,7 @@ if __name__ == '__main__':
     if os.path.isdir(SRC_VIDEO):
         shutil.copytree(SRC_VIDEO, os.path.join(DIST, 'video'))
     json.dump(palette, open(os.path.join(DIST, 'assets', 'nav.json'), 'w'))
-    for f in ['favicon.svg', 'vercel.json', '404.html', 'robots.txt']:
+    for f in ['favicon.svg', '404.html', 'robots.txt']:
         if os.path.exists(os.path.join(SITE, 'static', f)):
             shutil.copy(os.path.join(SITE, 'static', f), DIST)
     tot = sum(os.path.getsize(os.path.join(dp, f)) for dp, _, fs in os.walk(DIST) for f in fs)
